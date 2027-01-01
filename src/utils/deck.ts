@@ -30,3 +30,8 @@ export function calculateMasteryPercentage(
   const learnedInDeck = cards.filter((card) => learnedIds.has(card.id)).length;
   return Math.round((learnedInDeck / cards.length) * 100);
 }
+
+export function formatDeckSummary(cards: Flashcard[]): string {
+  const categories = new Set(cards.map((card) => card.category)).size;
+  return `${cards.length} tarjetas · ${categories} categorías`;
+}
