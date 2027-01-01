@@ -8,7 +8,7 @@ export interface Flashcard {
   example: string;
   exampleTranslation: string;
   level: CefrLevel;
-  category: 'Daily Life' | 'Work & Tech' | 'Phrasal Verbs' | 'Interviews';
+  category: 'Daily Life' | 'Work & Tech' | 'Phrasal Verbs' | 'Travel' | 'Interviews';
 }
 
 export const VOCABULARY_DECK: Flashcard[] = [
@@ -97,8 +97,8 @@ export const VOCABULARY_DECK: Flashcard[] = [
     word: 'thorough',
     phonetic: '/ˈθʌr.ə/',
     translation: 'minucioso, exhaustivo',
-    example: 'The maintainer left a thorough review on our pull request.',
-    exampleTranslation: 'El maintainer dejó una revisión minuciosa en nuestro pull request.',
+    example: 'Always do a thorough check of your passport before flying.',
+    exampleTranslation: 'Haz siempre una revisión minuciosa de tu pasaporte antes de volar.',
     level: 'B2',
     category: 'Interviews',
   },
@@ -121,5 +121,25 @@ export const VOCABULARY_DECK: Flashcard[] = [
     exampleTranslation: 'Hablamos sobre la escalabilidad del sistema durante la entrevista técnica.',
     level: 'B2',
     category: 'Interviews',
+  },
+  {
+    id: 'a2-itinerary',
+    word: 'itinerary',
+    phonetic: '/aɪˈtɪn.ər.ər.i/',
+    translation: 'itinerario de viaje',
+    example: 'We shared the trip itinerary with everyone in the group.',
+    exampleTranslation: 'Compartimos el itinerario del viaje con todos en el grupo.',
+    level: 'A2',
+    category: 'Travel',
+  },
+  {
+    id: 'b1-layover',
+    word: 'layover',
+    phonetic: '/ˈleɪ.əʊ.vər/',
+    translation: 'escala (entre vuelos)',
+    example: 'Our flight to London has a three-hour layover in Madrid.',
+    exampleTranslation: 'Nuestro vuelo a Londres tiene una escala de tres horas en Madrid.',
+    level: 'B1',
+    category: 'Travel',
   },
 ];
