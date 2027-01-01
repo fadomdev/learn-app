@@ -12,6 +12,13 @@ import {
   speakEnglish,
   type Accent,
 } from './utils/speech';
+import {
+  clearLearnedProgress,
+  loadAccent,
+  loadLearnedIds,
+  saveAccent,
+  saveLearnedIds,
+} from './utils/storage';
 
 const LEVELS: LevelFilter[] = ['ALL', 'A2', 'B1', 'B2'];
 
@@ -19,8 +26,18 @@ export function App() {
   const [levelFilter, setLevelFilter] = useState<LevelFilter>('ALL');
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
-  const [accent, setAccent] = useState<Accent>('en-US');
-  const [learnedIds, setLearnedIds] = useState<Set<string>>(() => new Set());
+  const [accent, setAccent] = useState<Accent>(() => loadAccent());
+  const [learnedIds, setLearnedIds] = useState<Set<string>>(() =>
+    loadLearnedIds()
+  );
+
+  useEffect(() => {
+    saveLearnedIds(learnedIds);
+  }, [learnedIds]);
+
+  useEffect(() => {
+    saveAccent(accent);
+  }, [accent]);
 
   const activeCards = useMemo(
     () => filterCardsByLevel(VOCABULARY_DECK, levelFilter),
@@ -59,6 +76,11 @@ export function App() {
       }
       return next;
     });
+  };
+
+  const handleResetProgress = () => {
+    clearLearnedProgress();
+    setLearnedIds(new Set());
   };
 
   useEffect(() => {
@@ -130,7 +152,18 @@ export function App() {
           <span>
             Tarjeta {currentIndex + 1} de {activeCards.length}
           </span>
-          <span>Dominio del mazo: {mastery}%</span>
+          <div className="progress-actions">
+            <span>Dominio del mazo: {mastery}%</span>
+            {learnedIds.size > 0 && (
+              <button
+                type="button"
+                className="btn-reset"
+                onClick={handleResetProgress}
+              >
+                Reiniciar progreso
+              </button>
+            )}
+          </div>
         </div>
         <div className="progress-track">
           <div className="progress-fill" style={{ width: `${mastery}%` }} />
@@ -223,6 +256,10 @@ export function App() {
           </p>
         </main>
       )}
+
+      <footer className="app-footer">
+        Consejo de estudio: repite cada oración en voz alta después de escuchar el audio.
+      </footer>
     </div>
   );
 }
