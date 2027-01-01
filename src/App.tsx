@@ -4,6 +4,7 @@ import { VOCABULARY_DECK } from './data/vocabulary';
 import {
   calculateMasteryPercentage,
   filterCardsByLevel,
+  formatDeckSummary,
   getNextCardIndex,
   getPrevCardIndex,
   type LevelFilter,
@@ -109,7 +110,9 @@ export function App() {
   return (
     <div className="app-shell">
       <header className="hero">
-        <div className="badge">LearnApp · Interactive English Studio</div>
+        <div className="badge">
+          LearnApp · {formatDeckSummary(VOCABULARY_DECK)}
+        </div>
         <h1>Domina inglés práctico, una tarjeta a la vez</h1>
         <p className="subtitle">
           Voltea las tarjetas, escucha pronunciación real y marca tu dominio por

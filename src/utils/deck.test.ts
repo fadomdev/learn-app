@@ -3,6 +3,7 @@ import { VOCABULARY_DECK } from '../data/vocabulary';
 import {
   calculateMasteryPercentage,
   filterCardsByLevel,
+  formatDeckSummary,
   getNextCardIndex,
   getPrevCardIndex,
 } from './deck';
@@ -34,5 +35,11 @@ describe('deck utilities', () => {
 
     expect(calculateMasteryPercentage(learned, a2Cards)).toBe(expected);
     expect(calculateMasteryPercentage(learned, [])).toBe(0);
+  });
+
+  it('formats deck summary with card and unique category counts', () => {
+    const summary = formatDeckSummary(VOCABULARY_DECK);
+    expect(summary).toContain(`${VOCABULARY_DECK.length} tarjetas`);
+    expect(summary).toContain('categorías');
   });
 });
