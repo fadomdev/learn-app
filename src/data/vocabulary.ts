@@ -8,7 +8,7 @@ export interface Flashcard {
   example: string;
   exampleTranslation: string;
   level: CefrLevel;
-  category: 'Daily Life' | 'Work & Tech' | 'Phrasal Verbs';
+  category: 'Daily Life' | 'Work & Tech' | 'Phrasal Verbs' | 'Interviews';
 }
 
 export const VOCABULARY_DECK: Flashcard[] = [
@@ -97,9 +97,29 @@ export const VOCABULARY_DECK: Flashcard[] = [
     word: 'thorough',
     phonetic: '/ˈθʌr.ə/',
     translation: 'minucioso, exhaustivo',
-    example: 'She gave thorough feedback on the new vocabulary module.',
-    exampleTranslation: 'Ella dio retroalimentación minuciosa sobre el nuevo módulo de vocabulario.',
+    example: 'The maintainer left a thorough review on our pull request.',
+    exampleTranslation: 'El maintainer dejó una revisión minuciosa en nuestro pull request.',
     level: 'B2',
-    category: 'Daily Life',
+    category: 'Interviews',
+  },
+  {
+    id: 'b1-walk-through',
+    word: 'walk through',
+    phonetic: '/wɔːk θruː/',
+    translation: 'explicar paso a paso',
+    example: 'Could you walk me through how you resolved that merge conflict?',
+    exampleTranslation: '¿Podrías explicarme paso a paso cómo resolviste ese conflicto de merge?',
+    level: 'B1',
+    category: 'Interviews',
+  },
+  {
+    id: 'b2-scalability',
+    word: 'scalability',
+    phonetic: '/ˌskeɪ.ləˈbɪl.ə.ti/',
+    translation: 'escalabilidad',
+    example: 'We discussed system scalability during the technical interview.',
+    exampleTranslation: 'Hablamos sobre la escalabilidad del sistema durante la entrevista técnica.',
+    level: 'B2',
+    category: 'Interviews',
   },
 ];
