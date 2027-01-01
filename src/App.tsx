@@ -110,10 +110,10 @@ export function App() {
     <div className="app-shell">
       <header className="hero">
         <div className="badge">LearnApp · Interactive English Studio</div>
-        <h1>Domina inglés práctico, una tarjeta a la vez</h1>
+        <h1>Aprende inglés práctico con Flashcards y Quiz</h1>
         <p className="subtitle">
-          Voltea las tarjetas, escucha pronunciación real y marca tu dominio por
-          nivel CEFR.
+          Escucha pronunciación US/UK, pon a prueba tu memoria y registra tu
+          progreso por nivel CEFR.
         </p>
       </header>
 
