@@ -256,6 +256,10 @@ export function App() {
           </p>
         </main>
       )}
+
+      <footer className="app-footer">
+        Consejo de estudio: repite cada oración en voz alta después de escuchar el audio.
+      </footer>
     </div>
   );
 }
