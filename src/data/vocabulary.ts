@@ -8,7 +8,7 @@ export interface Flashcard {
   example: string;
   exampleTranslation: string;
   level: CefrLevel;
-  category: 'Daily Life' | 'Work & Tech' | 'Phrasal Verbs';
+  category: 'Daily Life' | 'Work & Tech' | 'Phrasal Verbs' | 'Travel';
 }
 
 export const VOCABULARY_DECK: Flashcard[] = [
@@ -97,9 +97,29 @@ export const VOCABULARY_DECK: Flashcard[] = [
     word: 'thorough',
     phonetic: '/ˈθʌr.ə/',
     translation: 'minucioso, exhaustivo',
-    example: 'She gave thorough feedback on the new vocabulary module.',
-    exampleTranslation: 'Ella dio retroalimentación minuciosa sobre el nuevo módulo de vocabulario.',
+    example: 'Always do a thorough check of your passport before flying.',
+    exampleTranslation: 'Haz siempre una revisión minuciosa de tu pasaporte antes de volar.',
     level: 'B2',
-    category: 'Daily Life',
+    category: 'Travel',
+  },
+  {
+    id: 'a2-itinerary',
+    word: 'itinerary',
+    phonetic: '/aɪˈtɪn.ər.ər.i/',
+    translation: 'itinerario de viaje',
+    example: 'We shared the trip itinerary with everyone in the group.',
+    exampleTranslation: 'Compartimos el itinerario del viaje con todos en el grupo.',
+    level: 'A2',
+    category: 'Travel',
+  },
+  {
+    id: 'b1-layover',
+    word: 'layover',
+    phonetic: '/ˈleɪ.əʊ.vər/',
+    translation: 'escala (entre vuelos)',
+    example: 'Our flight to London has a three-hour layover in Madrid.',
+    exampleTranslation: 'Nuestro vuelo a Londres tiene una escala de tres horas en Madrid.',
+    level: 'B1',
+    category: 'Travel',
   },
 ];
