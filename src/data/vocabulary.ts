@@ -8,7 +8,7 @@ export interface Flashcard {
   example: string;
   exampleTranslation: string;
   level: CefrLevel;
-  category: 'Daily Life' | 'Work & Tech' | 'Phrasal Verbs' | 'Travel';
+  category: 'Daily Life' | 'Work & Tech' | 'Phrasal Verbs' | 'Travel' | 'Interviews';
 }
 
 export const VOCABULARY_DECK: Flashcard[] = [
@@ -100,7 +100,27 @@ export const VOCABULARY_DECK: Flashcard[] = [
     example: 'Always do a thorough check of your passport before flying.',
     exampleTranslation: 'Haz siempre una revisión minuciosa de tu pasaporte antes de volar.',
     level: 'B2',
-    category: 'Travel',
+    category: 'Interviews',
+  },
+  {
+    id: 'b1-walk-through',
+    word: 'walk through',
+    phonetic: '/wɔːk θruː/',
+    translation: 'explicar paso a paso',
+    example: 'Could you walk me through how you resolved that merge conflict?',
+    exampleTranslation: '¿Podrías explicarme paso a paso cómo resolviste ese conflicto de merge?',
+    level: 'B1',
+    category: 'Interviews',
+  },
+  {
+    id: 'b2-scalability',
+    word: 'scalability',
+    phonetic: '/ˌskeɪ.ləˈbɪl.ə.ti/',
+    translation: 'escalabilidad',
+    example: 'We discussed system scalability during the technical interview.',
+    exampleTranslation: 'Hablamos sobre la escalabilidad del sistema durante la entrevista técnica.',
+    level: 'B2',
+    category: 'Interviews',
   },
   {
     id: 'a2-itinerary',
